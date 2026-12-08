@@ -1,8 +1,18 @@
 # Changelog
 
+[Français](CHANGELOG.fr.md)
+
 All notable changes to `phil/bulk-actions` will be documented in this file.
 
 Updates should follow the [Keep a CHANGELOG](https://keepachangelog.com/) principles.
+
+## 0.1.2-alpha - 2026-12-08
+
+### Changed
+
+- `Run\RunId::generate()` gives a UUID v7 from `symfony/uid`, now required, in lowercase RFC 9562 form (36
+  characters, ordered by creation time) instead of 32 random hexadecimal digits; a `RunStore` keeps 36 characters.
+  `RunId::fromString()` still reads the 32 digits of a run confirmed before.
 
 ## 0.1.1-alpha - 2026-12-01
 
