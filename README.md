@@ -1,5 +1,7 @@
 # phil/bulk-actions
 
+[![OpenSSF Scorecard](https://api.scorecard.dev/projects/github.com/parler-haut-interagir-librement/bulk-actions/badge)](https://scorecard.dev/viewer/?uri=github.com/parler-haut-interagir-librement/bulk-actions)
+
 **Change thousands of records safely from an admin list: server-side selection, per-field edits, preview, per-item
 voters and versions, chunked runs, retries.**
 
@@ -89,8 +91,9 @@ $run = $confirmer->confirm($user, SelectionToken::fromString($tokenFromThePage),
 
 ## Requirements
 
-PHP 8.5 or later, with `ext-sodium`. No other package: Symfony Messenger, an outbox and an audit trail are reached
-through ports.
+PHP 8.5 or later, with `ext-sodium`, and `phil/ddd` 0.1, without a framework, which gives the errors of the domain the
+`DomainError` an application catches them by. No other package: Symfony Messenger, an outbox and an audit trail are
+reached through ports.
 
 ## Contributing
 

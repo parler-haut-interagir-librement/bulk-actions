@@ -1,4 +1,4 @@
-<!-- phil-dev source-sha256=c5236f5e2bdc6d9228fac6187550a94ed0e38376762b4842d94f8c782dc4ab3d -->
+<!-- phil-dev source-sha256=dc235458d104f370d8c0d5c4922817524a2ff9394a55a8646d510f69b44e2d01 -->
 # Journal des modifications
 
 [English](CHANGELOG.md)
@@ -7,9 +7,21 @@ Tous les changements notables de `phil/bulk-actions` sont consignés dans ce fic
 
 Les mises à jour suivent les principes de [Keep a CHANGELOG](https://keepachangelog.com/).
 
-## Non publié
+## 0.1.3-alpha - 2026-12-22
 
-La prochaine version est la 0.1.2-alpha.
+### Modifié
+
+- Exige `phil/ddd` 0.1, le vocabulaire commun des bibliothèques et des bundles qui modélisent un domaine.
+  `InvalidInput`, `NothingToRetry`, `AccessDenied`, `RunNotFound`, `ItemRefused` et `VersionConflict` implémentent
+  `Phil\Ddd\Exception\DomainError` : une application les attrape avec les autres erreurs du domaine d'un seul `catch`.
+  `SelectionUnavailable` et `UnknownAction`, un jeton qui n'ouvre rien et une action non déclarée, restent tels quels.
+
+### Corrigé
+
+- Une sélection dure le temps prévu autour d'un changement d'heure, quand l'horloge est dans un fuseau qui en a un :
+  l'écart était d'une heure.
+
+## 0.1.2-alpha - 2026-12-08
 
 ### Modifié
 

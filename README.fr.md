@@ -1,5 +1,7 @@
-<!-- phil-dev source-sha256=ec7ddd6b0f4cb7fce3ab67de5f37625399eb985d7c2c8e5c04cf6e8dc73ee51b -->
+<!-- phil-dev source-sha256=feda2e8292b2f2776e74f50c573d8abfca8bc33b9696685ccbed962cede71397 -->
 # phil/bulk-actions
+
+[![OpenSSF Scorecard](https://api.scorecard.dev/projects/github.com/parler-haut-interagir-librement/bulk-actions/badge)](https://scorecard.dev/viewer/?uri=github.com/parler-haut-interagir-librement/bulk-actions)
 
 **Modifiez des milliers d'enregistrements en toute sécurité depuis une liste d'administration : sélection côté serveur,
 modification champ par champ, aperçu, voters et versions par élément, exécution par lots, nouvelles tentatives.**
@@ -92,7 +94,8 @@ $run = $confirmer->confirm($user, SelectionToken::fromString($tokenFromThePage),
 
 ## Prérequis
 
-PHP 8.5 ou une version plus récente, avec `ext-sodium`. Aucun autre paquet : Symfony Messenger, une boîte d'envoi et une
+PHP 8.5 ou une version plus récente, avec `ext-sodium`, et `phil/ddd` 0.1, sans cadre, qui donne aux erreurs du domaine le
+`DomainError` par lequel une application les attrape. Aucun autre paquet : Symfony Messenger, une boîte d'envoi et une
 piste d'audit s'atteignent par des ports.
 
 ## Contribuer
